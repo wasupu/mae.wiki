@@ -1,4 +1,4 @@
-#Install the lejOS in a SD card
+# Install the lejOS in a SD card
 
 These links has the reference to make a java environment in a lego mindstorm brick
 
